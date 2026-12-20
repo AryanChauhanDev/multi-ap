@@ -1,24 +1,19 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Omni AI — multi-provider AI workspace" width="100%" />
-</p>
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,postgres,docker,nodejs&theme=dark" alt="TypeScript, Next.js, React, PostgreSQL, Docker and Node.js" />
-</div>
 
-<div align="center">
+<img src="assets/logo.png" alt="Omni AI logo" width="128" />
 
 # Omni AI
 
-### A multi-provider AI workspace for cloud models and local Ollama workers
+**A multi-provider AI workspace for cloud models and local Ollama workers.**
 
-[Overview](#overview) · [Capabilities](#capabilities) · [Architecture](#architecture) · [Run locally](#run-locally) · [Contribute](#contributing)
+[Overview](#overview) · [Capabilities](#capabilities) · [Architecture](#architecture) · [Run locally](#run-locally)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
-
-Omni AI brings several model providers and local inference workers into one web application. The repository is named multi-ap; **Omni AI** is the product name. It is actively developed, and this README distinguishes existing code from work that still needs completion or deployment-specific configuration.
-
-> Before deploying or relying on a feature, review [Development Status](DEVELOPMENT_STATUS.md), the [roadmap](docs/development-roadmap.md), [deployment setup](docs/deployment/setup.md), and [security documentation](docs/security/).
 
 ## Screenshots
 
