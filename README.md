@@ -1,4 +1,6 @@
-<img src="assets/banner.png" alt="Omni AI banner" width="100%" />
+<p align="center">
+  <img src="assets/banner.png" alt="Omni AI — multi-provider AI workspace" width="100%" />
+</p>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=ts,nextjs,react,postgres,docker,nodejs&theme=dark" alt="TypeScript, Next.js, React, PostgreSQL, Docker and Node.js" />
@@ -40,6 +42,10 @@ Omni AI brings several model providers and local inference workers into one web 
   <img src="docs/motion/screenshots/batch5-research-gpu.png" alt="OmniAI Studio Deep Research workspace" width="100%" />
   <br />
   <em>Deep Research — multi-source evidence synthesis</em>
+</p>
+
+<p align="center">
+  <img src="assets/architecture.png" alt="Omni AI architecture: Next.js workspace, API layer, cloud model providers, local Ollama worker and PostgreSQL" width="100%" />
 </p>
 
 ## Overview
