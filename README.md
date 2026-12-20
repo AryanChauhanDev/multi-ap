@@ -18,6 +18,30 @@ Omni AI brings several model providers and local inference workers into one web 
 
 > Before deploying or relying on a feature, review [Development Status](DEVELOPMENT_STATUS.md), the [roadmap](docs/development-roadmap.md), [deployment setup](docs/deployment/setup.md), and [security documentation](docs/security/).
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/motion/screenshots/landing-dark.png" alt="OmniAI Studio landing hero" width="100%" />
+</p>
+
+| Workspace Overview | Multi-Model Chat & Live Usage Rings |
+| :---: | :---: |
+| <img src="docs/motion/screenshots/workspace-overview-live.png" alt="OmniAI Studio workspace overview" width="100%" /> | <img src="docs/motion/screenshots/workspace-chat.png" alt="OmniAI Studio chat with live model replies and usage rings" width="100%" /> |
+
+| Compare Models (Side-by-Side Arena) | Image Studio (103-Model Catalog) |
+| :---: | :---: |
+| <img src="docs/motion/screenshots/workspace-compare.png" alt="OmniAI Studio side-by-side model comparison arena" width="100%" /> | <img src="docs/motion/screenshots/workspace-image.png" alt="OmniAI Studio image generation studio" width="100%" /> |
+
+| AI Studio | Data Lab |
+| :---: | :---: |
+| <img src="docs/motion/screenshots/batch7-ai-studio-gyroid.png" alt="OmniAI Studio AI Studio workflow interface" width="100%" /> | <img src="docs/motion/screenshots/batch7-data-lab-fieldlines.png" alt="OmniAI Studio Data Lab analytics workspace" width="100%" /> |
+
+<p align="center">
+  <img src="docs/motion/screenshots/batch5-research-gpu.png" alt="OmniAI Studio Deep Research workspace" width="100%" />
+  <br />
+  <em>Deep Research — multi-source evidence synthesis</em>
+</p>
+
 ## Overview
 
 Omni AI is designed around a single workspace for selecting models, starting conversations, comparing outputs, and connecting cloud inference with local workers. The codebase includes a Next.js web interface, server-side provider integrations, persistent PostgreSQL data, and authenticated worker jobs.
