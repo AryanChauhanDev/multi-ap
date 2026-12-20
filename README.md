@@ -175,3 +175,11 @@ Use the deployment guide for exact environment variables and owner bootstrap. Do
 Developed & owned by [Aryan Chauhan](https://github.com/AryanChauhanDev) · All Rights Reserved.
 
 </div>
+
+
+## Contributing
+
+Issues and focused pull requests are welcome. Never commit provider API keys,
+`.env` files, or user data; configure secrets on the server only. Changes to
+provider adapters should be verified against that provider with a small
+request before being described as working.
