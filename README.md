@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Omni AI logo" width="128" />
+<img src="assets/logo.png" alt="Omni AI logo" width="160" />
 
 # Omni AI
 
