@@ -1,26 +1,45 @@
-<div align="center">
+<img src="assets/banner.png" alt="Omni AI banner" width="100%" />
 
-<img src="assets/logo.png" alt="Omni AI logo" width="160" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,postgres,docker,nodejs&theme=dark" alt="TypeScript, Next.js, React, PostgreSQL, Docker and Node.js" />
+</div>
+
+<div align="center">
 
 # Omni AI
 
-**A multi-provider AI workspace for cloud models and local Ollama workers.**
+### A multi-provider AI workspace for cloud models and local Ollama workers
 
-[Overview](#overview) · [Capabilities](#capabilities) · [Architecture](#architecture) · [Run locally](#run-locally)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+[Overview](#overview) · [Capabilities](#capabilities) · [Architecture](#architecture) · [Run locally](#run-locally) · [Contribute](#contributing)
 
 </div>
+
+Omni AI brings several model providers and local inference workers into one web application. The repository is named multi-ap; **Omni AI** is the product name. It is actively developed, and this README distinguishes existing code from work that still needs completion or deployment-specific configuration.
+
+> Before deploying or relying on a feature, review [Development Status](DEVELOPMENT_STATUS.md), the [roadmap](docs/development-roadmap.md), [deployment setup](docs/deployment/setup.md), and [security documentation](docs/security/).
+
+## Screenshots
 
 <p align="center">
   <img src="docs/motion/screenshots/landing-dark.png" alt="OmniAI Studio landing hero" width="100%" />
 </p>
 
+| Workspace Overview | Multi-Model Chat & Live Usage Rings |
+| :---: | :---: |
+| <img src="docs/motion/screenshots/workspace-overview-live.png" alt="OmniAI Studio workspace overview" width="100%" /> | <img src="docs/motion/screenshots/workspace-chat.png" alt="OmniAI Studio chat with live model replies and usage rings" width="100%" /> |
+
+| Compare Models (Side-by-Side Arena) | Image Studio (103-Model Catalog) |
+| :---: | :---: |
+| <img src="docs/motion/screenshots/workspace-compare.png" alt="OmniAI Studio side-by-side model comparison arena" width="100%" /> | <img src="docs/motion/screenshots/workspace-image.png" alt="OmniAI Studio image generation studio" width="100%" /> |
+
+| AI Studio | Data Lab |
+| :---: | :---: |
+| <img src="docs/motion/screenshots/batch7-ai-studio-gyroid.png" alt="OmniAI Studio AI Studio workflow interface" width="100%" /> | <img src="docs/motion/screenshots/batch7-data-lab-fieldlines.png" alt="OmniAI Studio Data Lab analytics workspace" width="100%" /> |
+
 <p align="center">
-  <img src="assets/architecture.png" alt="Omni AI architecture" width="100%" />
+  <img src="docs/motion/screenshots/batch5-research-gpu.png" alt="OmniAI Studio Deep Research workspace" width="100%" />
+  <br />
+  <em>Deep Research — multi-source evidence synthesis</em>
 </p>
 
 ## Overview
@@ -175,11 +194,3 @@ Use the deployment guide for exact environment variables and owner bootstrap. Do
 Developed & owned by [Aryan Chauhan](https://github.com/AryanChauhanDev) · All Rights Reserved.
 
 </div>
-
-
-## Contributing
-
-Issues and focused pull requests are welcome. Never commit provider API keys,
-`.env` files, or user data; configure secrets on the server only. Changes to
-provider adapters should be verified against that provider with a small
-request before being described as working.
